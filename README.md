@@ -1,6 +1,6 @@
 # App de Películas
 
-![app_de_peliculas](./public/preview/Inicio_App_de_peliculas.png)
+![App de Películas](preview/Inicio_App_de_peliculas.png)
 
 ## Descripción
 
